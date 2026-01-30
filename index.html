@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Anime List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🍜 Anime Search Engine</h1>
+
+    <!-- search-box sesuai CSS -->
+    <form id="searchForm" class="search-box">
+      <input
+        type="text"
+        id="keyword"
+        placeholder="Cari anime favoritmu..."
+        required
+      />
+      <button type="submit">Cari</button>
+    </form>
+    
+    <!-- loading -->
+    <p id="loading" class="loading"></p>
+
+    <!-- grid anime -->
+    <div id="animeList" class="anime-list"></div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
